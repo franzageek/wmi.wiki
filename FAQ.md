@@ -57,7 +57,7 @@ We will try to fix the problem in the next versions.
 # Planned Features
 ## Do you plan to make WMI able to install Windows on a single partition instead of the entire disk?
 Sure I do. I'm currently figuring out a method to do that. You'll see what I have in mind in the next few versions.
-## Do you plan to merge the BIOS, and the UEFI version?
+## Do you plan to merge the BIOS and the UEFI version?
 Yes, I do. I do not have any valid idea in my mind right now, but in the future i'll try to create a method to successfully install Windows on a UEFI and a BIOS system both from a single WMI version.
 ## Do you plan to add a GUI to WMI?
 As long as WMI will be coded in Batch, no. Even if the options to make a GUI in Batch are a lot (Button Function and MenuBar function by KVC, BatBox.exe etc.), almost no one of them can be used in WMI. 
