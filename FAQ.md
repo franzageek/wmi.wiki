@@ -19,7 +19,7 @@ After that, I spent 1 or 2 weeks to figure out how to make that Batch file more 
 
 And second, no, I don't think this will be popular: who tf would need a Batch, ugly, text-based, uncomplete Windows installer?
 
-# Existing features
+# Existing Features
 ##  What are the differences between the BIOS and the UEFI version?
 As you might, or might not know, BIOS and UEFI are two different things.
 
@@ -54,4 +54,9 @@ It reverts all the changes made to the disk you selected for the installation, g
 WMI Rollback 0.1.0 UEFI edition doesn't support the use of WMI after the formatting process: this means that if you encountered an error and WMI Rollback formatted your disk, you can only use it again by installing Windows with the default installer (the classic one).
 
 ######
+# Planned Features
+
+# Errors and Troubleshooting
+## Help! "The C: drive is taken from WMI's USB"
+# General Help
 
