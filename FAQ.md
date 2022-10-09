@@ -96,7 +96,7 @@ This error shows up if WMI **cannot detect the installation drive.** Try rebooti
 
 
 This error shows up if the **drive-letter C is already taken by your boot drive**. The letter C needs to be **unassigned** for WMI to work.
-You can fix this error only by booting from another source.
+You can fix this error only by booting from another source. [More details...](https://github.com/franzageek/wmi/wiki/FAQ#fix-it-this-way)
   
 ### Error Code E0019
 ![e0019](https://user-images.githubusercontent.com/88248950/178575821-2096db7d-b3d9-4f4e-9a95-257bccfa6ec6.gif)
@@ -131,7 +131,8 @@ Then you have E, F, G and all the remaining letters.
 
 But, if you boot from USB (not a floppy and not a DVD drive), the Windows Setup assigns the "C" letter to it, making it unavailable.
 
-### Fix it this way!
+**Fix**
 You can fix this error only by booting from another source (a DVD drive, a floppy) or search online available solutions to avoid the assignment of the "C" letter to the installation media.
+
 # General Help
 
