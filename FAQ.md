@@ -45,16 +45,22 @@ As you see, there's no way to create an universal way to use WMI both on BIOS an
 If you need to install Windows 8.1 or 10 in VirtualBox or VMware, you have to use the BIOS version if you don't enable the option "EFI" in the machine's settings. 
 But if you want to install Windows 11, you will have to use WMI UEFI in every case: Windows 11 doesn't support BIOS.
 
-## WMI Rollback? Never heard of it. Is that virus?
+## WMI Rollback? Never heard of it
 No, don't worry!
 WMI Rollback is a small piece of software embedded with WMI 0.2.0 and later. It prevents your HDD from getting corrupted when encountering errors during the setup process a.k.a Stage 0.
 
 It reverts all the changes made to the disk you selected for the installation, getting it ready again for a next installation.
 
 WMI Rollback 0.1.0 UEFI edition doesn't support the use of WMI after the formatting process: this means that if you encountered an error and WMI Rollback formatted your disk, you can only use it again by installing Windows with the default installer (the classic one).
+We will try to fix the problem in the next versions.
 
-######
 # Planned Features
+## Do you plan to make WMI able to install Windows on a single partition instead of the entire disk?
+Sure I do. I'm currently figuring out a method to do that. You'll see what I have in mind in the next few versions.
+## Do you plan to merge the BIOS, and the UEFI version?
+Yes, I do. I do not have any valid idea in my mind right now, but in the future i'll try to create a method to successfully install Windows on a UEFI and a BIOS system both from a single WMI version.
+## Do you plan to add a GUI to WMI?
+As long as WMI will be coded in Batch, no. Even if the options to make a GUI in Batch are a lot (Button Function and MenuBar function by KVC, BatBox.exe etc.) ...
 
 # Errors and Troubleshooting
 ## Help! "The C: drive is taken from WMI's USB"
