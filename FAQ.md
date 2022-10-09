@@ -68,8 +68,70 @@ I would have to rewrite them from scratch adapting to the very few resources and
 ## Do you plan to swich from Batch to a _real_ programming language?
 Yes, I do! For now, I think Batch is the best option: I code in Batch for more than 7 years, and I know how to do basically everything in Batch.
 I'm currently learning a nuch of other programming languages, but at the moment I don't feel comfortable to port WMI to them. Maybe in the future, but not for now. I have to feel more confident using those programming languages.
+## Do you plan to make WMI multilingual?
+Yes, but this is not my priority at the moment. I think I'll do that after publishing the first stable release of WMI. For now, WMI is still a beta.
+## Do you plan to add more features and options to WMI Rollback?
+Yes, I am. I'm currently doing this. You'll see the changes in the next versions.
 
-# Errors and Troubleshooting
-## Help! "The C: drive is taken from WMI's USB"
+
+# General WMI behaviour
+## Help, I get an error!
+Here you can find **common errors of WMI**:
+
+### Error Code E0008
+ > **ERROR: The C: letter is already taken from another drive! Fix the error, then reboot.**
+
+
+This error shows up if you're **running WMI from your USB that has been assigned the letter C.** The letter C needs to be **unassigned** for WMI to work.
+You can fix this error [this way](https://github.com/franzageek/wmi/#1-get-wmibat-and-copy-it-on-your-usb-stick).
+
+### Error Code E00010
+ > **ERROR: Cannot find the installation medium.**
+
+
+This error shows up if WMI **cannot detect the installation drive.** Try rebooting or change USB stick.
+
+### Error Code E0012
+ > **ERROR: The C: letter is taken from the installation drive! Fix the error and reboot.**
+
+
+This error shows up if the **drive-letter C is already taken by your boot drive**. The letter C needs to be **unassigned** for WMI to work.
+You can fix this error only by booting from another source.
+  
+### Error Code E0019
+![e0019](https://user-images.githubusercontent.com/88248950/178575821-2096db7d-b3d9-4f4e-9a95-257bccfa6ec6.gif)
+
+This error shows up as a **blinking text saying "The system cannot find the file specified"** when you try to run WMI. This happens because **WMI cannot read a temporary file stored on the USB, because the drive is detected as a dirty volume**. Try with another USB or try rebooting. 
+
+### Error Code E0021
+ > **ERROR: Something went wrong when applying the image.**
+
+
+This error shows up when **something goes wrong while applying Windows Image**. Try rebooting and starting the program again.
+
+### Error Code E0023
+ > **ERROR: Something went wrong when creating boot files.**
+
+This error shows up when **something goes wrong while creating boot files**. Try typing manually the command **"bcdboot C:\Windows /s W: /F ALL"** and then reboot.
+
+### Error Code E0030
+ > **To complete Stage 2, please run WMI from an elevated CMD prompt.**
+
+
+This error shows up when you're **running WMI to complete Stage 2 from a non-elevated CMD prompt.** Try running WMI from an elevated CMD prompt.
+
+If you encountered **any kind of problem, please [open a issue](https://github.com/franzageek/wmi/issues)**.
+
+## Help, the C letter is taken from the installation drive!
+So, if you get this error, maybe you're booting from an USB.
+
+You know, the preferred letter for Windows is the "C". "A" and "B" are reserved for the floppy drives, and the "D" is reserved for the DVD drive.
+Then you have E, F, G and all the remaining letters.
+"C" is the first letter that can be assigned to an HDD or an SSD, or basically a system drive. So, Windows prefers that letter.
+
+But, if you boot from USB (not a floppy and not a DVD drive), the Windows Setup assigns the "C" letter to it, making it unavailable.
+
+### Fix it this way!
+You can fix this error only by booting from another source (a DVD drive, a floppy) or search online available solutions to avoid the assignment of the "C" letter to the installation media.
 # General Help
 
