@@ -60,7 +60,11 @@ Sure I do. I'm currently figuring out a method to do that. You'll see what I hav
 ## Do you plan to merge the BIOS, and the UEFI version?
 Yes, I do. I do not have any valid idea in my mind right now, but in the future i'll try to create a method to successfully install Windows on a UEFI and a BIOS system both from a single WMI version.
 ## Do you plan to add a GUI to WMI?
-As long as WMI will be coded in Batch, no. Even if the options to make a GUI in Batch are a lot (Button Function and MenuBar function by KVC, BatBox.exe etc.) ...
+As long as WMI will be coded in Batch, no. Even if the options to make a GUI in Batch are a lot (Button Function and MenuBar function by KVC, BatBox.exe etc.), almost no one of them can be used in WMI. 
+
+We have to remember that the Windows setup is just a Windows PE environment without any system disk. And because of this, no one of the functions needed to make a GUI in Batch are supported in Windows PE.
+
+I would have to rewrite them from scratch adapting to the very few resources and features of Windows PE. It would not be worth the effort.
 
 # Errors and Troubleshooting
 ## Help! "The C: drive is taken from WMI's USB"
