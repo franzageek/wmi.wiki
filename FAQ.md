@@ -24,7 +24,7 @@ And second, no, I don't think this will be popular: who tf would need a Batch, u
 As you might, or might not know, BIOS and UEFI are two different things.
 
 ### Basic knowledge of BIOS and UEFI
-BIOS, or Basic Input Output System, is an old piece of software, which starts before anything else in your computer. It test all the hardware, and then boots to your OS. After running the POST, or Power On Self Test, reads the Master Boot Record (MBR). The MBR is the information located in the first sector of a disk. It identifies where the OS is, and then starts it.
+BIOS, or Basic Input Output System, is an old piece of software, which starts before anything else in your computer. It test all the hardware, and then boots to your OS. After running the POST, or Power On Self Test, it reads the Master Boot Record (MBR). The MBR is the information located in the first sector of a disk. It identifies where the OS is, and then starts it.
 BIOS is more than 20 years old now, and it's full of limitations: one of them is the use of MBR which supports only disks up to 2TB with a maximum of 4 partitions. 
 
 That's why UEFI (Unified Extensible Firmware Interface) replaced BIOS, in the following years, allowing disks up to 8ZB and 128 partitions to be used 
@@ -43,7 +43,7 @@ The rest of the disk is formatted using NTFS and then the UEFI boot files are cr
 As you see, there's no way to create an universal way to use WMI both on BIOS and UEFI systems, so I created 2 separate versions of it.
 
 If you need to install Windows 8.1 or 10 in VirtualBox or VMware, you have to use the BIOS version if you don't enable the option "EFI" in the machine's settings. 
-But if you want to install Windows 11, you will have to use WMI UEFI in every case: Windows 11 doesn't support BIOS.
+But if you want to install Windows 11, you will have to use WMI UEFI in any case: Windows 11 doesn't support BIOS.
 
 ## WMI Rollback? Never heard of it
 No, don't worry!
@@ -67,7 +67,7 @@ We have to remember that the Windows setup is just a Windows PE environment with
 I would have to rewrite them from scratch adapting to the very few resources and features of Windows PE. It would not be worth the effort.
 ## Do you plan to swich from Batch to a _real_ programming language?
 Yes, I do! For now, I think Batch is the best option: I code in Batch for more than 7 years, and I know how to do basically everything in Batch.
-I'm currently learning a nuch of other programming languages, but at the moment I don't feel comfortable to port WMI to them. Maybe in the future, but not for now. I have to feel more confident using those programming languages.
+I'm currently learning a bunch of other programming languages, but at the moment I don't feel comfortable to port WMI to them. Maybe in the future, but not for now. I have to feel more confident using those programming languages.
 ## Do you plan to make WMI multilingual?
 Yes, but this is not my priority at the moment. I think I'll do that after publishing the first stable release of WMI. For now, WMI is still a beta.
 ## Do you plan to add more features and options to WMI Rollback?
@@ -82,7 +82,7 @@ Here you can find **common errors of WMI**:
  > **ERROR: The C: letter is already taken from another drive! Fix the error, then reboot.**
 
 
-This error shows up if you're **running WMI from your USB that has been assigned the letter C.** The letter C needs to be **unassigned** for WMI to work.
+This error shows up if you're **running WMI from your USB that has been assigned the letter C to**, or if **your computer contains 2 or more disks and one of them is the C: drive.** The letter C needs to be **unassigned** for WMI to work.
 #### Fix
 You can fix the error this way:
 1. Take 2 empty USB disks;
