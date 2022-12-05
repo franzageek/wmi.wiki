@@ -20,6 +20,8 @@ You can fix the error this way:
 9. Unplug the USB named like that;
 10. Check for the other USB by trying to type `D:`, `E:` or `F:` (depending on how many disks you have in your PC) and once you found one containing `wmi.bat` start WMI by simply typing `wmi`
 
+Luckily, with the newest version, you can install Windows to any letter you want! And the best part is that Windows won't even notice...
+
 ### Help, WMI cannot find the installation medium!
  > **ERROR: Cannot find the installation medium.**
 
@@ -74,5 +76,3 @@ Try running WMI from an elevated CMD prompt.
 
 
 If you encountered **any kind of problem, please [open a issue](https://github.com/franzageek/wmi/issues)**.
-
-# General Help
