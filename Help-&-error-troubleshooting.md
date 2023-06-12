@@ -46,6 +46,7 @@ The letter C needs to be **unassigned** for WMI to work.
 
 #### Fix
 You can fix this error only by booting from another source (like a DVD drive, that Windows assigns the D: letter at.).
+> Actually, we recently introduced a letter-selection menu that will be displayed if C letter is unavailable. This way, you will be able to choose any other letter you want (as long as it's free), and Windows won't even notice!
   
 ### Help, the system cannot find the file specified!
 ![e0019](https://user-images.githubusercontent.com/88248950/178575821-2096db7d-b3d9-4f4e-9a95-257bccfa6ec6.gif)
