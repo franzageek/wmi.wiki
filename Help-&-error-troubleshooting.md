@@ -1,3 +1,5 @@
+Hey! You're currently in the **Help** section. Use the sidebar on the right to quickly jump to the question you're looking and answer to.
+
 # General WMI behaviour
 ## Help, I get an error!
 Here you can find **common errors of WMI**:
@@ -8,6 +10,9 @@ Here you can find **common errors of WMI**:
 
 This error shows up if you're **running WMI from your USB that has been assigned the letter C to**, or if **your computer contains 2 or more disks and one of them is the C: drive.** The letter C needs to be **unassigned** for WMI to work.
 #### Fix
+
+> Ok. What you're about to read is a very-dumb procedure to fix a very-dumb problem. Don't worry - from WMI 0.2.0 (I think!?) on you won't need this. It'd be a complete waste of time. So if you're using an older version, just use the latest one. Update. Just. Update.
+
 You can fix the error this way:
 1. Take 2 empty USB disks;
 2. Copy `wmi.bat` on both of them;
@@ -20,7 +25,7 @@ You can fix the error this way:
 9. Unplug the USB named like that;
 10. Check for the other USB by trying to type `D:`, `E:` or `F:` (depending on how many disks you have in your PC) and once you found one containing `wmi.bat` start WMI by simply typing `wmi`
 
-Luckily, with the newest version, you can install Windows to any letter you want! And the best part is that Windows won't even notice...
+> Luckily, with the newest version, you can install Windows to any letter you want! And the best part is that Windows won't even notice...
 
 ### Help, WMI cannot find the installation medium!
  > **ERROR: Cannot find the installation medium.**
