@@ -65,7 +65,7 @@ We have to remember that the Windows setup is just a Windows PE environment with
 
 I would have to rewrite them from scratch adapting to the very few resources and features of Windows PE. It would not be worth the effort.
 ## Do you plan to switch from Batch to a _real_ programming language?
-Yes, I do! For now, I think Batch is the best option: I'm coding in Batch for more than 7 years, and I know how to do basically everything in Batch.
+Yes, I do! For now, I think Batch is the best option: I've coded in Batch for more than 7 years, and I know how to do basically everything I want in Batch.
 I'm currently learning a bunch of other programming languages, but at the moment I don't feel comfortable to port WMI to them. Maybe in the future, but not for now. I have to feel more confident using those programming languages.
 ## Do you plan to make WMI multilingual?
 Yes, but this is not my priority at the moment. I think I'll do that after publishing the first stable release of WMI. For now, WMI is still a beta.
