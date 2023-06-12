@@ -64,7 +64,7 @@ This error shows up when **something goes wrong while applying Windows Image**.
 
 #### Fix
 You don't need to worry about this. WMI Rollback saves you if something wrong happens.
-It's like a doctor: it fixes all the problems and it makes the disk ready again.
+It fixes all the problems and it makes the disk ready again.
 
 ### Help, I can't run WMI to complete Stage 2!
  > **To complete Stage 2, please run WMI from an elevated CMD prompt.**
