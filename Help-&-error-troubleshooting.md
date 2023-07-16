@@ -80,5 +80,7 @@ This error shows up when you're **running WMI to complete Stage 2 from a non-ele
 #### Fix
 Try running WMI from an elevated CMD prompt.
 
+## Known bugs
+Here you can find a description of known bugs, fixed and unfixed ones, to understand why they occur and how I managed to fix them.
 
 If you encountered **any kind of problem, please [open a issue](https://github.com/franzageek/wmi/issues)**.
