@@ -2,6 +2,8 @@ Hi! Welcome to WMI's wiki!
 
 Please use the navigation menu on the right to find the right topic for you.
 
+___
+
 **Note: the entire repository is under maintenance (C++ port coming soon).**
 
 **Please come back later.**
