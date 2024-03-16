@@ -1,4 +1,4 @@
-Hi! Welcome to WMI's wiki!
+Hi and welcome to WMI's wiki!
 
 Please use the navigation menu on the right to find the right topic for you.
 
